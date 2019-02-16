@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <body>
 <h2 align="center"> BIG DATA ANALYTICS AND APPLICATIONS PROJECT </h2>
-<h4><b>Professor:</b> Yug Yung Lee</h4>
-<h4>Team Details - Team Id: 1</h4>
 
+### Professor: Yug Yung Lee
+### Team Name: SINEW
+### Team Members:
 <blockquote>
 <p><strong>Name: </strong>Hiresh Jakkana Baskar</p>
 <p><strong>Class Id: </strong>8</p>
@@ -23,3 +24,6 @@
 <p><strong>Name: </strong>Veeresha M Thotigar</p>
 <p><strong>Class Id: </strong>26</p>
 </blockquote>
+
+<h2>Objective:</h2>
+<h2>Objective:</h2>
